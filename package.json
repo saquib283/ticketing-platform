@@ -27,5 +27,13 @@
   "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "pnpm": {
+    "overrides": {
+        "drizzle-orm": "0.44.6"
+    }
   }
 }

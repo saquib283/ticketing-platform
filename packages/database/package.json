@@ -6,20 +6,27 @@
   "types": "./src/index.ts",
   "scripts": {
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate",
+    "db:migrate": "dotenv -e ../../apps/api/.env -- drizzle-kit migrate",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
-    "db:seed": "tsx src/seed.ts"
+    "db:seed": "tsx src/seed.ts",
+    "seed": "dotenv -e ../../apps/api/.env -- ts-node src/seed.ts"
   },
   "dependencies": {
-    "drizzle-orm": "^0.36.4",
+    "@neondatabase/serverless": "^1.0.2",
+    "drizzle-orm": "0.44.6",
+    "pg": "^8.16.3",
     "postgres": "^3.4.5"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "drizzle-kit": "^0.30.1",
+    "@types/node": "^20.11.24",
+    "@types/pg": "^8.15.5",
+    "dotenv": "^17.2.3",
+    "dotenv-cli": "^10.0.0",
+    "drizzle-kit": "^0.31.5",
+    "ts-node": "^10.9.2",
     "tsx": "^4.19.2",
-    "typescript": "^5.9.2",
-    "@types/node": "^20.11.24"
+    "typescript": "^5.9.2"
   }
 }

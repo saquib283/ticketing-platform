@@ -1,0 +1,4 @@
+export const PRICE_POLLING_INTERVAL = 30000;
+
+export const MAX_TICKETS_PER_ORDER = 10;
+
